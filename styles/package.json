@@ -16,10 +16,10 @@
   "author": "Mark Hollomon",
   "type": "module",
   "exports": {
-    "./scss/*" : "./scss/*"
+    "./*" : {"sass" : "./scss/*", "default": "./scss/*"}
   },
   "files": [
-    "src/*scss"
+    "./scss/*"
   ],
   "peerDependencies": {
     "sass" : "^1.108.2"
