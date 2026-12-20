@@ -1,0 +1,32 @@
+{
+  "name": "@styleworks/styles",
+  "version": "1.0.0",
+  "description": "Styles",
+  "keywords": [
+    "css",
+    "scss",
+    "styles"
+  ],
+  "homepage": "https://github.com/mhhollomon/styleworks#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mhhollomon/styleworks/styles"
+  },
+  "license": "MIT",
+  "author": "Mark Hollomon",
+  "type": "module",
+  "exports": {
+    "./scss/*" : "./scss/*"
+  },
+  "files": [
+    "src/*scss"
+  ],
+  "peerDependencies": {
+    "sass" : "^1.108.2"
+  },
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+
+}
