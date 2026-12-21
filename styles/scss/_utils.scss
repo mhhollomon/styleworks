@@ -1,4 +1,5 @@
 @use 'sass:list';
+@use 'sass:math';
 
 /* Sets the different spacings */
 
@@ -29,7 +30,7 @@ $spacing: (
  * MARGIN
  ***********************************************/
 
- /* create properties for eac of the spacings */
+ /* create properties for each of the spacings */
 
  :root {
     @each $index, $count in $spacing {
@@ -68,6 +69,10 @@ $spacing: (
     width : 100%;
  }
 
+ @for $i from 1 through 12 {
+    .w-#{$i} { width: #{math.div(100, $i)}#{'%'}; }
+ }
+
 /***********************************************
  * FONT SIZE
  ***********************************************/
@@ -90,14 +95,17 @@ $font-sizes : (
 }
 
 @for $i from 1 through list.length($font-sizes) {
-
     .fs-#{$i} { font-size: list.nth($font-sizes, $i); }
-
 }
 
-.fw-bold {
+.bold, .fw-bold {
     font-weight : bold;
 }
+
+.italic {
+    font-style : italic;
+}
+
 
 .txt-center {
     text-align : center;
@@ -105,10 +113,6 @@ $font-sizes : (
 
 .txt-left {
     text-align: left;
-}
-
-.italic {
-    font-style : italic;
 }
 
 /***********************************************
@@ -147,6 +151,10 @@ $font-sizes : (
     }
 }
 
+.bd-warning {
+    border-color: var(--clr-warning);
+}
+
 
 /***********************************************
  ***********************************************
@@ -175,6 +183,10 @@ $font-sizes : (
 
 .justify-content-center {
     justify-content: center;
+}
+
+.justify-content-around {
+    justify-content: space-around;
 }
 
 /***********************************************
