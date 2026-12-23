@@ -48,6 +48,18 @@ $spacing: (
     .mx-#{$index} { margin-inline: calc(var(--spacer) * #{$count}); }
 }
 
+.ms-auto {
+    margin-inline-start : auto;
+}
+
+.me-auto {
+    margin-inline-end: auto;
+}
+
+.mx-auto {
+    margin-inline : auto;
+}
+
 /***********************************************
  * PADDING
  ***********************************************/
@@ -106,6 +118,10 @@ $font-sizes : (
     font-style : italic;
 }
 
+.normal {
+    font-style: normal;
+}
+
 
 .txt-center {
     text-align : center;
@@ -113,6 +129,10 @@ $font-sizes : (
 
 .txt-left {
     text-align: left;
+}
+
+.txt-right {
+    text-align: right;
 }
 
 /***********************************************
