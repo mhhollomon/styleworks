@@ -205,6 +205,10 @@ $font-sizes : (
  * JUSTIFY-CONTENT
  ***********************************************/
 
+.justify-content-around {
+    justify-content: space-around;
+}
+
 .justify-content-between {
     justify-content: space-between;
 }
@@ -213,8 +217,8 @@ $font-sizes : (
     justify-content: center;
 }
 
-.justify-content-around {
-    justify-content: space-around;
+.justify-content-end {
+    justify-content: end;
 }
 
 /***********************************************
