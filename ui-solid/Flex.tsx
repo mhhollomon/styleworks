@@ -1,28 +1,28 @@
 import { round, concat } from "radashi";
 import { ParentProps } from "solid-js";
-type dirType = "col"|"row"|"column";
+type dirType = "col"|"row"|"col-reverse"| "row-reverse";
 
 type FlexProps = ParentProps & {
     gap? : number;
-    className? : string | string[];
+    classes? : string | string[];
     dir? : dirType;
 };
 
-export default function Flex({children, gap, className, dir} : FlexProps) {
+export default function Flex({children, gap, classes, dir} : FlexProps) {
 
-    let classes = ['d-flex'];
+    let class_list = ['d-flex'];
 
     if (gap) {
         gap = Math.min(Math.max(round(gap), 0), 6);
-        classes.push(`gap-${gap}`);
+        class_list.push(`gap-${gap}`);
     }
 
     if (dir) {
-       classes.push('flex-dir-' + dir.substring(0,3));
+       class_list.push('flex-dir-' + dir);
     }
 
-    classes = concat(classes, className);
+    class_list = concat(class_list, classes);
 
-    return (<div class={classes}>{children}</div>)
+    return (<div class={class_list}>{children}</div>)
 
 }

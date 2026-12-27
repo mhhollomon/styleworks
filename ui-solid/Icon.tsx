@@ -9,6 +9,6 @@ interface IconProps {
 export default function Icon({icon, size="1em", classes} : IconProps) {
 
     return (
-        <div class={['frm-icon-block', classes]} style={{width : size, height : size}}>{icon}</div>
+        <div class={['sw-icon-block', classes]} style={{width : size, height : size}}>{icon}</div>
     )
 }

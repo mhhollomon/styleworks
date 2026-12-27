@@ -2,7 +2,7 @@
 
 @layer component {
 
-    .frm-icon-block {
+    .sw-icon-block {
         display : inline-block;
     }
 
@@ -11,13 +11,18 @@
     with the text.
     */
     .btn-icon-text {
-        display :flex;
+        display: flex;
         align-items: center;
         gap : var(--spacing-1);
 
         svg {
             display : inline-block;
         }
+    }
+
+    .sw-icon-btn-icon:hover {
+        transform : scale(1.2);
+        font-weight: bold;
     }
 
 }

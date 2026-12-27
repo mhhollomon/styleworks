@@ -189,8 +189,16 @@ $font-sizes : (
     flex-direction: row;
 }
 
+.flex-dir-row-reverse {
+    flex-direction: row-reverse;
+}
+
 .flex-dir-col {
     flex-direction: column;
+}
+
+.flex-dir-col-reverse {
+    flex-direction: column-reverse;
 }
 
 /***********************************************
@@ -231,6 +239,10 @@ $font-sizes : (
 
 .flex-nowrap {
     flex-wrap: nowrap;
+}
+
+.flex-no-grow {
+    flex-grow: 0;
 }
 
 /***********************************************

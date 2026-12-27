@@ -21,7 +21,7 @@ export default function IconBtn({classes, icon, text='', variant, disabled=false
     )
     return <button class={class_list}
             onClick={onClick} disabled={disabled}>
-        <Icon icon={icon} />
+        <Icon classes="sw-icon-btn-icon" icon={icon} />
         {text}
     </button>;
 
