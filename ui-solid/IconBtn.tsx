@@ -1,19 +1,25 @@
+import { concat } from "radashi";
 import Icon from "./Icon";
-import { JSX } from "@solidjs/web/jsx-runtime";
+import { Element as SolidElement } from "solid-js";
 
 
-interface IconBtnProps {
-    icon : JSX.Element;
-    classes? : string;
-    text : string;
+type IconBtnProps = {
+    icon : SolidElement;
+    classes? : string | string[];
+    text? : string;
     variant? : string;
     disabled? : boolean;
     onClick? : () => void;
 }
 
-export default function IconBtn({classes, icon, text, variant="brand", disabled=false, onClick} : IconBtnProps) {
+export default function IconBtn({classes, icon, text='', variant, disabled=false, onClick} : IconBtnProps) {
 
-    return <button class={["btn btn-icon-text", `vrnt-${variant}`, classes]} 
+    const class_list = concat(
+        'btn', 'btn-icon-text',
+        variant ? `vrnt-${variant}` : undefined,
+        classes
+    )
+    return <button class={class_list}
             onClick={onClick} disabled={disabled}>
         <Icon icon={icon} />
         {text}

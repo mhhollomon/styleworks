@@ -1,8 +1,9 @@
-import { JSX } from "@solidjs/web/jsx-runtime";
+import { Element as SolidElement } from "solid-js";
+
 
 interface IconProps {
     size? : string;
-    icon : JSX.Element;
+    icon : SolidElement;
     classes? : string;
 }
 export default function Icon({icon, size="1em", classes} : IconProps) {
