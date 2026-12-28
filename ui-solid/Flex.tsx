@@ -11,25 +11,25 @@ type FlexProps = ParentProps & {
     justify? : justifyType;
 };
 
-export default function Flex({children, gap, classes, dir, justify} : FlexProps) {
+export default function Flex(p : FlexProps) {
 
     let class_list = ['d-flex'];
 
-    if (gap) {
-        gap = Math.min(Math.max(round(gap), 0), 6);
+    if (p.gap) {
+        const gap = Math.min(Math.max(round(p.gap), 0), 6);
         class_list.push(`gap-${gap}`);
     }
 
-    if (dir) {
-       class_list.push('flex-dir-' + dir);
+    if (p.dir) {
+       class_list.push('flex-dir-' + p.dir);
     }
 
-    if (justify) {
-        class_list.push('justify-content-' + justify);
+    if (p.justify) {
+        class_list.push('justify-content-' + p.justify);
     }
 
-    class_list = concat(class_list, classes);
+    class_list = concat(class_list, p.classes);
 
-    return (<div class={class_list}>{children}</div>)
+    return (<div class={class_list}>{p.children}</div>)
 
 }

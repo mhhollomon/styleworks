@@ -12,17 +12,17 @@ type IconBtnProps = {
     onClick? : () => void;
 }
 
-export default function IconBtn({classes, icon, text='', variant, disabled=false, onClick} : IconBtnProps) {
+export default function IconBtn(p : IconBtnProps) {
 
     const class_list = concat(
         'btn', 'btn-icon-text',
-        variant ? `vrnt-${variant}` : undefined,
-        classes
+        p.variant ? `vrnt-${p.variant}` : undefined,
+        p.classes
     )
     return <button class={class_list}
-            onClick={onClick} disabled={disabled}>
-        <Icon classes="sw-icon-btn-icon" icon={icon} />
-        {text}
+            onClick={p.onClick} disabled={p.disabled}>
+        <Icon classes="sw-icon-btn-icon" icon={p.icon} />
+        {p.text || ''}
     </button>;
 
 }
