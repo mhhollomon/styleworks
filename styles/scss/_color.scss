@@ -21,6 +21,10 @@
 
 /* BACKGROUND COLORS *******************************/
 
+.bg-inherit {
+    background-color: inherit;
+}
+
 .bg-brand {
     background-color : var(--clr-brand) !important;
 }
