@@ -5,7 +5,7 @@ import solid from '@solidjs/vite-plugin'
 
 export default defineConfig({
   root: './playground',
-  plugins: [solid()],
+  plugins: [solid({start: true, diagnostics: false, ssr: false})],
   test: {
     root: '.',
     environment: 'node',

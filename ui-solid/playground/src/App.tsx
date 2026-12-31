@@ -1,9 +1,11 @@
-import { MyButton } from '../../src'
+import { Flex } from '../../src'
 
-export function App() {
+export default function App() {
   return (
     <>
-      <MyButton type="primary" />
+      <Flex>
+        <div>Hello</div>
+      </Flex>
     </>
   )
 }
