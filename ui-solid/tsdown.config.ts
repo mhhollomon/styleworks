@@ -4,7 +4,12 @@ import { defineConfig } from 'tsdown'
 // export both js and jsx
 export default defineConfig([
   {
+    entry: {
+      index: 'src/index.ts',
+      icons: 'src/icons.ts',
+    },
     platform: 'neutral',
+    dts: true,
     // use the solid plugin to handle jsx
     plugins: [solid()],
   },
