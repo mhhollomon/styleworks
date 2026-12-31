@@ -13,7 +13,7 @@ type FlexProps = ParentProps & {
 
 export default function Flex(p : FlexProps) {
 
-    let class_list = ['d-flex'];
+    let class_list = ['sw-flex'];
 
     if (p.gap) {
         const gap = Math.min(Math.max(round(p.gap), 0), 6);

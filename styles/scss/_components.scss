@@ -1,6 +1,10 @@
 /* Used internally by the components */
 
-@layer component {
+@layer components {
+
+    .sw-flex {
+        display: flex;
+    }
 
     .sw-icon-block {
         display : inline-block;
