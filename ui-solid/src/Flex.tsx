@@ -11,7 +11,7 @@ type FlexProps = ParentProps & {
     justify? : justifyType;
 };
 
-export default function Flex(p : FlexProps) {
+export function Flex(p : FlexProps) {
 
     let class_list = ['sw-flex'];
 

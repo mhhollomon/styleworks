@@ -1,23 +1,18 @@
 {
   "compilerOptions": {
-    "paths" : {
-        "~/*" : ["./src/*"]
-    },
-
-    // General
-    "jsx": "preserve",
-    "jsxImportSource": "@solidjs/web",
     "target": "ESNext",
-
-    // Modules
-    "isolatedModules": true,
+    "jsxImportSource": "@solidjs/web",
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "noEmit": true,
-
-    // Type Checking & Safety
+    "paths": {
+      "~/*": ["./src/*"]
+    },
+    "types": ["node"],
+    "allowJs": true,
     "strict": true,
-    "skipLibCheck": true,
-    //"types": ["vite/client"]
+    "strictNullChecks": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "skipLibCheck": true
   }
 }

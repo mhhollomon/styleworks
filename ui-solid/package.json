@@ -1,40 +1,59 @@
 {
-  "name": "@styleworks/ui-solid",
-  "version": "1.0.0",
-  "description": "Components",
-  "keywords": [
-    "solidjs",
-    "ui",
-    "components"
-  ],
-  "homepage": "https://github.com/mhhollomon/styleworks#readme",
+  "name": "solid-components-starter",
+  "type": "module",
+  "version": "0.0.0",
+  "description": "A starter for creating a SolidJS component library.",
+  "author": "Author Name <author.name@mail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/author/library#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mhhollomon/styleworks/ui-solid"
+    "url": "git+https://github.com/author/library.git"
   },
-  "license": "MIT",
-  "author": "Mark Hollomon",
-  "type": "module",
+  "bugs": {
+    "url": "https://github.com/author/library/issues"
+  },
   "exports": {
-    "./*.tsx": "./*.tsx"
+    ".": {
+      "types": "./dist/index.d.ts",
+      "solid": "./dist/index.jsx",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
   },
   "files": [
-    "./*.tsx"
+    "dist"
   ],
-  "dependencies": {
-    "radashi": "^13.1.2"
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "play": "vite",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "release": "bumpp",
+    "prepublishOnly": "pnpm run build"
   },
   "peerDependencies": {
+    "@solidjs/meta": "^2.0.0",
+    "@solidjs/router": "^2.0.1",
     "@solidjs/web": "^2.0.6",
-    "sass": "^1.108.2",
     "solid-js": "^2.0.6"
   },
   "devDependencies": {
+    "@rolldown-plugin/solid": "^0.2.0",
+    "@solidjs/testing-library": "^0.8.10",
+    "@solidjs/vite-plugin": "^3.0.1",
     "@types/node": "^26.6.12",
-    "jsdom": "^31.3.0",
-    "typescript": "^7.1.2"
+    "@vitest/browser-playwright": "^5.1.2",
+    "tsdown": "^0.23.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   },
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "dependencies": {
+    "radashi": "^13.1.2"
   }
 }

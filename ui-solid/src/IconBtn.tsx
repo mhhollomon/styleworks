@@ -1,5 +1,5 @@
 import { concat } from "radashi";
-import Icon from "./Icon";
+import {Icon} from "./Icon";
 import { Element as SolidElement } from "solid-js";
 
 
@@ -12,7 +12,7 @@ type IconBtnProps = {
     onClick? : () => void;
 }
 
-export default function IconBtn(p : IconBtnProps) {
+export function IconBtn(p : IconBtnProps) {
 
     const class_list = concat(
         'btn', 'btn-icon-text',

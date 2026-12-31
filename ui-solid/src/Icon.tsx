@@ -6,7 +6,7 @@ type IconProps = {
     icon : SolidElement;
     classes? : string;
 }
-export default function Icon(p : IconProps) {
+export function Icon(p : IconProps) {
 
     function def_size() {
         return p.size || '1em';

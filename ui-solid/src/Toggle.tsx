@@ -1,5 +1,4 @@
-import { createMemo } from 'solid-js';
-import IconBtn from './IconBtn';
+import {IconBtn} from './IconBtn';
 import { file_check_fill_icon, file_icon } from './icons';
 
 
@@ -11,7 +10,7 @@ type ToggleProps = {
     classes? : string,
 }
 
-export default function Toggle(props : ToggleProps) {
+export function Toggle(props : ToggleProps) {
 
     function handleStateChange() {
         props.onStateChange(!props.state)

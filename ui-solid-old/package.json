@@ -1,0 +1,40 @@
+{
+  "name": "@styleworks/ui-solid",
+  "version": "1.0.0",
+  "description": "Components",
+  "keywords": [
+    "solidjs",
+    "ui",
+    "components"
+  ],
+  "homepage": "https://github.com/mhhollomon/styleworks#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mhhollomon/styleworks/ui-solid"
+  },
+  "license": "MIT",
+  "author": "Mark Hollomon",
+  "type": "module",
+  "exports": {
+    "./*.tsx": "./*.tsx"
+  },
+  "files": [
+    "./*.tsx"
+  ],
+  "dependencies": {
+    "radashi": "^13.1.2"
+  },
+  "peerDependencies": {
+    "@solidjs/web": "^2.0.6",
+    "sass": "^1.108.2",
+    "solid-js": "^2.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
