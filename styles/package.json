@@ -1,6 +1,6 @@
 {
   "name": "@styleworks/styles",
-  "version": "1.0.0",
+  "version": "1.6.0",
   "description": "Styles",
   "keywords": [
     "css",
@@ -16,17 +16,19 @@
   "author": "Mark Hollomon",
   "type": "module",
   "exports": {
-    "./*" : {"sass" : "./scss/*", "default": "./scss/*"}
+    "./*": {
+      "sass": "./scss/*",
+      "default": "./scss/*"
+    }
   },
   "files": [
     "./scss/*"
   ],
   "peerDependencies": {
-    "sass" : "^1.108.2"
+    "sass": "^1.108.2"
   },
 
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   }
-
 }

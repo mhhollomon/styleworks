@@ -1,6 +1,6 @@
 {
   "name": "@styleworks/ui-solid",
-  "version": "1.1.0",
+  "version": "1.6.0",
   "description": "Components",
   "keywords": [
     "solidjs",
@@ -46,7 +46,6 @@
     "@solidjs/web": "^2.0.6",
     "@styleworks/styles": "^1.0.0",
     "solid-js": "^2.0.6"
-
   },
   "devDependencies": {
     "@rolldown-plugin/solid": "^0.2.0",
