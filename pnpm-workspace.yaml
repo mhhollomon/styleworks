@@ -1,0 +1,19 @@
+packages:
+  - 'styles'
+  - 'ui-solid'
+
+allowBuilds:
+  # Used by Sass
+  '@parcel/watcher': true
+
+# no skills
+skills :
+  dirs : []
+
+
+trustLockfile: true
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 10080 # 7 days
+
+overrides:
+  '@styleworks/styles' : workspace:*

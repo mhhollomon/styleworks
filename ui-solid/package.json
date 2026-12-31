@@ -44,7 +44,9 @@
   },
   "peerDependencies": {
     "@solidjs/web": "^2.0.6",
+    "@styleworks/styles": "^1.0.0",
     "solid-js": "^2.0.6"
+
   },
   "devDependencies": {
     "@rolldown-plugin/solid": "^0.2.0",
