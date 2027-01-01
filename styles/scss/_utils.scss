@@ -252,9 +252,16 @@ $font-sizes : (
 /***********************************************
  * FLEX GAP
  ***********************************************/
+
+:root {
+    @each $index, $count in $spacing {
+        --gap-#{$index} : calc(var(--spacer) * #{$count});
+    }
+}
+
 @each $index, $count in $spacing {
-    .gap-#{$index} {gap: calc(var(--spacer) * #{$count});}
-    .gap-col-#{$index} {column-gap: calc(var(--spacer) * #{$count});}
-    .gap-row-#{$index} {row-gap: calc(var(--spacer) * #{$count});}
+    .gap-#{$index} {gap: var(--gap-#{$index});}
+    .gap-col-#{$index} {column-gap: var(--gap-#{$index});}
+    .gap-row-#{$index} {row-gap: var(--gap-#{$index});}
 }
 
