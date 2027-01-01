@@ -15,11 +15,13 @@ export default defineConfig([
   },
   {
     platform: 'neutral',
-    inputOptions: {
-      transform: {
-        jsx: 'preserve',
-      },
-    },
+    // This is in the tsconfig.json - where it is needed to
+    // keep vscode happy.
+    // inputOptions: {
+    //   transform: {
+    //     jsx: 'preserve',
+    //   },
+    // },
     outExtensions: () => ({ js: '.jsx' }),
   },
 ])
