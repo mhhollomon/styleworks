@@ -1,9 +1,4 @@
 {
-    "name": "styleworks",
-    "description": "Styles that work",
-    "version": "1.6.0",
-    "author": "Mark Hollomon",
-    "license": "MIT",
     "private": true,
     "packageManager": "pnpm@12.31.0"
 }
