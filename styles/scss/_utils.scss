@@ -13,6 +13,14 @@ $spacing: (
     6: 12
 );
 
+ /* create properties for each of the spacings */
+
+ :root {
+    @each $index, $count in $spacing {
+        --spacing-#{$index} : calc(var(--spacer) * #{$count});
+    }
+ }
+
 
 /***********************************************
  * DISPLAY
@@ -30,22 +38,15 @@ $spacing: (
  * MARGIN
  ***********************************************/
 
- /* create properties for each of the spacings */
-
- :root {
-    @each $index, $count in $spacing {
-        --spacing-#{$index} : calc(var(--spacer) * #{$count});
-    }
- }
 
 @each $index, $count in $spacing {
-    .m-#{$index}  { margin: calc(var(--spacer) * #{$count}); }
-    .mt-#{$index} { margin-block-start: calc(var(--spacer) * #{$count}); }
-    .mb-#{$index} { margin-block-end: calc(var(--spacer) * #{$count}); }
-    .ms-#{$index} { margin-inline-start: calc(var(--spacer) * #{$count}); }
-    .me-#{$index} { margin-inline-end: calc(var(--spacer) * #{$count}); }
-    .my-#{$index} { margin-block: calc(var(--spacer) * #{$count}); }
-    .mx-#{$index} { margin-inline: calc(var(--spacer) * #{$count}); }
+    .m-#{$index}  { margin: var(--spacing-#{$index}); }
+    .mt-#{$index} { margin-block-start: var(--spacing-#{$index}); }
+    .mb-#{$index} { margin-block-end: var(--spacing-#{$index}); }
+    .ms-#{$index} { margin-inline-start: var(--spacing-#{$index}); }
+    .me-#{$index} { margin-inline-end: var(--spacing-#{$index}); }
+    .my-#{$index} { margin-block: var(--spacing-#{$index}); }
+    .mx-#{$index} { margin-inline: var(--spacing-#{$index}); }
 }
 
 .ms-auto {
@@ -65,13 +66,13 @@ $spacing: (
  ***********************************************/
 
 @each $index, $count in $spacing {
-    .p-#{$index}  { padding: calc(var(--spacer) * #{$count}); }
-    .pt-#{$index} { padding-block-start: calc(var(--spacer) * #{$count}); }
-    .pb-#{$index} { padding-block-end: calc(var(--spacer) * #{$count}); }
-    .ps-#{$index} { padding-inline-start: calc(var(--spacer) * #{$count}); }
-    .pe-#{$index} { padding-inline-end: calc(var(--spacer) * #{$count}); }
-    .py-#{$index} { padding-block: calc(var(--spacer) * #{$count}); }
-    .px-#{$index} { padding-inline: calc(var(--spacer) * #{$count}); }
+    .p-#{$index}  { padding: var(--spacing-#{$index}); }
+    .pt-#{$index} { padding-block-start: var(--spacing-#{$index}); }
+    .pb-#{$index} { padding-block-end: var(--spacing-#{$index}); }
+    .ps-#{$index} { padding-inline-start: var(--spacing-#{$index}); }
+    .pe-#{$index} { padding-inline-end: var(--spacing-#{$index}); }
+    .py-#{$index} { padding-block: var(--spacing-#{$index}); }
+    .px-#{$index} { padding-inline: var(--spacing-#{$index}); }
 }
 
 /***********************************************
@@ -255,7 +256,7 @@ $font-sizes : (
 
 :root {
     @each $index, $count in $spacing {
-        --gap-#{$index} : calc(var(--spacer) * #{$count});
+        --gap-#{$index} : var(--spacing-#{$index});
     }
 }
 
